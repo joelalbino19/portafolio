@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:portafolio/config/localization/arb/app_localizations.dart';
 
 import 'firebase_options.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'package:portafolio/config/localization/app_localization.dart';
 import 'package:portafolio/config/router/app_router.dart';
 import 'package:portafolio/config/theme/app_theme.dart';
 import 'package:portafolio/presentation/helpers/global_keys.dart';
